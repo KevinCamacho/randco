@@ -1,4 +1,5 @@
 import React, { FC } from 'react';
+import { getImage } from '../../util/images';
 import './AboutUsPage.scss';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
@@ -8,7 +9,7 @@ import { LazyLoadImage } from 'react-lazy-load-image-component';
 
 const AboutUsPage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
     const raquelImageName = isMobile ? 'raquel.jpg' : 'raquel.jpg';
-    const raquelImage = require(`../../images/AboutUsPage/${raquelImageName}`);
+    const raquelImage = getImage('AboutUsPage', raquelImageName);
     return (
         <Container id="aboutUsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
             <LazyLoadImage id="aboutUsPage_mainImage" src={hero} effect="blur" />

@@ -1,4 +1,5 @@
 import React, { FC } from 'react';
+import { getImage } from '../../../util/images';
 import './ProductView.scss';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
@@ -7,7 +8,7 @@ import type { IProduct } from '../../../data';
 
 const ProductView: FC<{ product: IProduct, index: number }> = ({ product, index }) => {
     const isEvenProduct = index % 2 === 0;
-    const productImage = require(`../../../images/ProductsPage/${product.productImage}`);
+    const productImage = getImage('ProductsPage', product.productImage);
 
     return (
         <Row className="product-view">

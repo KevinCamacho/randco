@@ -1,4 +1,5 @@
 import React, { FC } from 'react';
+import { getImage } from '../../util/images';
 import './ProductsPage.scss';
 import Container from 'react-bootstrap/Container';
 import { products } from '../../data';
@@ -8,7 +9,7 @@ import Col from 'react-bootstrap/Col';
 import ProductView from './Product/ProductView';
 
 const ProductsPage: FC = () => {
-    const mainImage = require(`../../images/ProductsPage/${products.heroImage}`);
+    const mainImage = getImage('ProductsPage', products.heroImage);
     return (
         <Container id="productsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
             <LazyLoadImage id="productsPage_mainImage" src={mainImage} effect="blur" />
