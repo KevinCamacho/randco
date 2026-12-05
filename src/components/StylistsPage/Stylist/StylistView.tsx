@@ -1,4 +1,5 @@
 import React, { FC } from 'react';
+import { getImage } from '../../../util/images';
 import './StylistView.scss';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
@@ -9,7 +10,7 @@ import { IStylist } from '../../../data';
 
 const Stylist: FC<{ stylist: IStylist, index: number }> = ({ stylist, index }) => {
 
-    const stylistImage = require(`../../../images/StylistsPage/${stylist.image}`);
+    const stylistImage = getImage('StylistsPage', stylist.image);
 
     const isEvenStylist = index % 2 === 0;
     return (

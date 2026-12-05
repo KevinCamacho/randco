@@ -1,4 +1,5 @@
 import React, { FC } from 'react';
+import { getImage } from '../util/images';
 import './HomePage.scss';
 import Container from 'react-bootstrap/Container';
 import Carousel from 'react-bootstrap/Carousel';
@@ -39,7 +40,7 @@ const HomePage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
                     <Carousel pause="hover">
                         {carouselData.map((carouselItem) => {
                             const imageName = isMobile ? carouselItem.mobileImage : carouselItem.desktopImage;
-                            const carouselImage = require(`../images/carousel/${imageName}`);
+                            const carouselImage = getImage('carousel', imageName);
                             return (
                                 <Carousel.Item className="cursor-pointer" onClick={() => handleCarouselImageClick(carouselItem)}>
                                     <LazyLoadImage className="carousel-image" src={carouselImage} alt={carouselItem.altText} effect="blur" />
