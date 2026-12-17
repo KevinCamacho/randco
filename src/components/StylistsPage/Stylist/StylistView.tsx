@@ -36,7 +36,7 @@ const Stylist: FC<{ stylist: IStylist, index: number }> = ({ stylist, index }) =
                 </Row>
             </Col>
             <Col xs={{ span: 12, order: 'first' }} md={{ span: 6, order: isEvenStylist ? 'last' : 'first' }}>
-                <LazyLoadImage className="stylist-image" src={stylistImage} alt={stylist.name} effect="blur" />
+                <LazyLoadImage className="stylist-image" src={stylistImage} alt={stylist.name} style={{ objectPosition: stylist.imagePosition }} effect="blur" />
             </Col>
         </Row>
     )

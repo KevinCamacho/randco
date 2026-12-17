@@ -3,14 +3,17 @@
 #bookOnlinePage-title {}
 
 #bookOnlinePage_mainImage {
-    height: 250px;
-    width: 70%;
+    height: 540px;
+    width: auto;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: 50% 50%;
 }
 
 @media screen and (max-width: 767px) {
     #bookOnlinePage_mainImage {
-        height: 200px;
+        height: auto;
         width: 100%;
     }
 }
