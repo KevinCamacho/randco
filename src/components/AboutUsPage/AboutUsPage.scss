@@ -14,14 +14,17 @@
 }
 
 #aboutUsPage_mainImage {
-    height: 250px;
-    width: 70%;
+    height: 540px;
+    width: auto;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: 50% 30%;
 }
 
 @media screen and (max-width: 767px) {
     #aboutUsPage_mainImage {
-        height: 200px;
+        height: auto;
         width: 100%;
     }
 }

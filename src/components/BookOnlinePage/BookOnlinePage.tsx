@@ -3,7 +3,7 @@ import './BookOnlinePage.scss';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import { LazyLoadImage } from 'react-lazy-load-image-component';
-import bookingHero from '../../images/ProductsPage/hero.jpg';
+import bookingHero from '../../images/BookOnlinePage/hero.jpg';
 
 const BookOnlinePage: FC = () => {
     return (

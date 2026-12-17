@@ -5,15 +5,17 @@ export interface ICarousel {
     altText: string;
     navigate?: string;
     redirect?: string;
+    mobileBackdropColor?: string; // on mobile, show the whole (wide) image centered on this color instead of cropping it to the tall carousel
 }
 
 export const carouselData: ICarousel[] = [
     {
-        "desktopImage": "6E1A7305.jpg",
-        "mobileImage": "6E1A7279.jpg",
+        "desktopImage": "GAB_7959.jpg",
+        "mobileImage": "GAB_7959.jpg",
         "text": "Meet the team behind it all",
         "altText": "Meet the team",
-        "navigate": "/meet-the-stylists"
+        "navigate": "/meet-the-stylists",
+        "mobileBackdropColor": "#d0d6cb"
     },
     {
         "desktopImage": "RCO-101.jpg",
