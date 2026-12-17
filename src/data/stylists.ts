@@ -40,6 +40,7 @@ export const stylists: IStylist[] = [
         "image": "jamie.jpg",
         "imagePosition": "50% 36%",
         "name": "Jamie Friedman",
-        "flavorText": "I've always had a passion for the beauty industry since I was a child. I always wanted to do my dolls hair in any styles I could! I love helping women feel confident by enhancing their natural beauty. Im loving lived in color and learning new balayage techniques. I'm passionate about creating looks that leave you feeling radiant and confident . When I'm not behind the chair, I'm a wife and mom who loves making memories with my family. Whether we’re traveling or enjoying a cozy weekend at home cooking and baking. In my free time you'll often find me reading or learning a new craft."
+        "instagram": "https://www.instagram.com/beautymarkbyjamie/",
+        "flavorText": "I've always had a passion for the beauty industry since I was a child. I always wanted to do my doll's hair in any styles I could! I love helping women feel confident by enhancing their natural beauty. I'm loving lived in color and learning new balayage techniques. I'm passionate about creating looks that leave you feeling radiant and confident. When I'm not behind the chair, I'm a wife and mom who loves making memories with my family. Whether we’re traveling or enjoying a cozy weekend at home cooking and baking. In my free time you'll often find me reading or learning a new craft."
     }
 ];
