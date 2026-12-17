@@ -8,6 +8,10 @@ export default defineConfig({
         // AWS Amplify serves the "build" folder (the old create-react-app output dir).
         outDir: 'build',
     },
+    ssr: {
+        // bundle dependencies into the prerender build (scripts/prerender.js) so Node can run it as-is
+        noExternal: true,
+    },
     server: {
         port: 3000,
         open: true,

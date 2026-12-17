@@ -3,11 +3,12 @@ import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Table from 'react-bootstrap/Table';
 import './ServicesPage.scss';
-import { services } from '../../data';
+import { services, getSeoPage } from '../../data';
 
 const ServicesPage: FC = () => {
     return (
         <Container fluid="md" className="route-root" style={{ textAlign: 'center' }}>
+            <h1 className="visually-hidden">{getSeoPage('/services')?.heading}</h1>
 
             <div style={{ display: 'flex', flexDirection: 'row', flexWrap: 'nowrap', alignItems: 'center', justifyContent: 'center' }}>
 

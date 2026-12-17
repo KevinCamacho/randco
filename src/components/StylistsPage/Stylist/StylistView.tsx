@@ -20,12 +20,12 @@ const Stylist: FC<{ stylist: IStylist, index: number }> = ({ stylist, index }) =
                     <div>
                         <Row>
                             <Col>
-                                <div className="person-name stylist-name">{stylist.name}</div>
+                                <h2 className="person-name stylist-name page-heading">{stylist.name}</h2>
                             </Col>
                             <Col xs="auto">
                                 <div className="flexbox-row social-logo-container">
-                                    {stylist.facebook && <img className="facebook-logo" src={facebookIcon} alt="facebook" onClick={() => window.open(stylist.facebook)} />}
-                                    {stylist.instagram && <img style={{ marginLeft: '17px' }} className="insta-logo" src={instaIcon} alt="instagram" onClick={() => window.open(stylist.instagram)} />}
+                                    {stylist.facebook && <img className="facebook-logo" src={facebookIcon} alt={`${stylist.name} on Facebook`} onClick={() => window.open(stylist.facebook)} />}
+                                    {stylist.instagram && <img style={{ marginLeft: '17px' }} className="insta-logo" src={instaIcon} alt={`${stylist.name} on Instagram`} onClick={() => window.open(stylist.instagram)} />}
                                 </div>
                             </Col>
                         </Row>
@@ -36,7 +36,7 @@ const Stylist: FC<{ stylist: IStylist, index: number }> = ({ stylist, index }) =
                 </Row>
             </Col>
             <Col xs={{ span: 12, order: 'first' }} md={{ span: 6, order: isEvenStylist ? 'last' : 'first' }}>
-                <LazyLoadImage className="stylist-image" src={stylistImage} alt={stylist.name} style={{ objectPosition: stylist.imagePosition }} effect="blur" />
+                <LazyLoadImage className="stylist-image" src={stylistImage} alt={`${stylist.name}, hair stylist at Raquel & Company in Montgomery, NY`} style={{ objectPosition: stylist.imagePosition }} effect="blur" />
             </Col>
         </Row>
     )

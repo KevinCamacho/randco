@@ -13,7 +13,7 @@ const TestimonialsPage: FC = () => {
     return (
         <Container id="testimonialsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
             <Row style={{ marginTop: '17px' }}>
-                <div id="clientThoughts-Header">Client Thoughts</div>
+                <h1 id="clientThoughts-Header" className="page-heading">Client Thoughts</h1>
             </Row>
             <Row>
                 <Col>

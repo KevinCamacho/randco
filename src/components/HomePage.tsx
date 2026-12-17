@@ -7,7 +7,7 @@ import { useNavigate } from 'react-router-dom';
 import { ICarousel, carouselData } from '../data';
 import { LazyLoadImage } from 'react-lazy-load-image-component';
 import { InstagramEmbed } from 'react-social-media-embed';
-import { instagram } from '../data';
+import { instagram, getSeoPage } from '../data';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
@@ -24,6 +24,7 @@ const HomePage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
 
     return (
         <Container fluid="md" className="route-root" style={{ textAlign: 'center' }}>
+            <h1 className="visually-hidden">{getSeoPage('/')?.heading}</h1>
             <Row>
                 {/* <Col xs={{ span: 12, order: 'last' }} md={4}>
                     <Carousel pause="hover">
@@ -51,7 +52,7 @@ const HomePage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
                                         <LazyLoadImage className="carousel-image" src={carouselImage} alt={carouselItem.altText} effect="blur" />
                                     }
                                     <Carousel.Caption>
-                                        <h3 className="white-text-black-border">{carouselItem.text}</h3>
+                                        <h2 className="h3 white-text-black-border">{carouselItem.text}</h2>
                                     </Carousel.Caption>
                                 </Carousel.Item>)
                         })}

@@ -7,12 +7,14 @@ import { LazyLoadImage } from 'react-lazy-load-image-component';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import ProductView from './Product/ProductView';
+import { getSeoPage } from '../../data';
 
 const ProductsPage: FC = () => {
     const mainImage = getImage('ProductsPage', products.heroImage);
     return (
         <Container id="productsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="productsPage_mainImage" src={mainImage} effect="blur" />
+            <h1 className="visually-hidden">{getSeoPage('/products')?.heading}</h1>
+            <LazyLoadImage id="productsPage_mainImage" src={mainImage} alt="Hair products at Raquel & Company" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
                 <div>{products.heroText}</div>
             </Row>

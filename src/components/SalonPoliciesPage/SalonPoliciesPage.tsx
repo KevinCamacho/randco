@@ -9,14 +9,14 @@ import { salonPolicies } from '../../data';
 const SalonPoliciesPage: FC = () => {
     return (
         <Container id="salonPoliciesPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="salonPoliciesPage_mainImage" src={hero} effect="blur" />
+            <LazyLoadImage id="salonPoliciesPage_mainImage" src={hero} alt="Inside Raquel & Company hair salon" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
-                <div id="salonPoliciesPage-title">{salonPolicies.title}</div>
+                <h1 id="salonPoliciesPage-title" className="page-heading">{salonPolicies.title}</h1>
             </Row>
             {salonPolicies.sections.map(section => (
                 <Row key={section.title} style={{ marginTop: '17px', textAlign: 'left' }}>
                     <div className="policy-section">
-                        <div className="policy-title">{section.title}</div>
+                        <h2 className="policy-title page-heading">{section.title}</h2>
                         <div className="policy-content">{section.content.split('\n\n').map((para, i) => <p key={i}>{para}</p>)}</div>
                     </div>
                 </Row>

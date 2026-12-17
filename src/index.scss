@@ -34,6 +34,14 @@ body {
   color: $color2;
 }
 
+// page titles are real headings for search engines, but keep the look of the text they replaced
+.page-heading {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+
 .raleway-font {
   font-family: 'Raleway Dots', cursive;
   -webkit-text-stroke: 0.5px;

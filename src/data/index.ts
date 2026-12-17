@@ -20,3 +20,5 @@ export type { IProduct, IProductsData } from './products';
 
 export { salonPolicies } from './salonPolicies';
 export type { ISalonPolicies, IPolicySection } from './salonPolicies';
+export { SITE_URL, seoPages, getSeoPage } from './seo';
+export type { ISeoPage } from './seo';

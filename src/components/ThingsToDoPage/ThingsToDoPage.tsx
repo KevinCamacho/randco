@@ -3,7 +3,7 @@ import './ThingsToDoPage.scss';
 import Container from 'react-bootstrap/Container';
 import Col from 'react-bootstrap/Col';
 import Row from 'react-bootstrap/Row';
-import { thingsToDo, IBusiness, IThingsToDo } from '../../data';
+import { thingsToDo, IBusiness, IThingsToDo, getSeoPage } from '../../data';
 
 const ThingsToDoPage: FC<({ isMobile: boolean })> = (props) => {
 
@@ -24,7 +24,7 @@ const ThingsToDoPage: FC<({ isMobile: boolean })> = (props) => {
     const generateCol = (thingToDo: IThingsToDo) => {
         return (
             <div className="thing-to-do-section" style={{ paddingTop: '34px' }}>
-                <div className="headline">{thingToDo.headline}</div>
+                <h2 className="headline page-heading">{thingToDo.headline}</h2>
                 {generateList(thingToDo.businessList)}
             </div>
         )
@@ -35,8 +35,9 @@ const ThingsToDoPage: FC<({ isMobile: boolean })> = (props) => {
             <Row>
                 <div>9 Bridge St, Montgomery, NY 12549</div>
                 <div className="horizontal-divider divider"></div>
-                <div className="title-heading">THINGS</div>
-                <div className="sub-heading" style={{ marginTop: '-10px' }}>to do. see. & eat.</div>
+                <h1 className="visually-hidden">{getSeoPage('/things-to-do')?.heading}</h1>
+                <div className="title-heading" aria-hidden="true">THINGS</div>
+                <div className="sub-heading" style={{ marginTop: '-10px' }} aria-hidden="true">to do. see. & eat.</div>
             </Row>
             <Row>
                 <Col xs={12} md={6} style={!props.isMobile ? { textAlign: 'left' } : {}}>

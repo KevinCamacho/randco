@@ -11,9 +11,9 @@ import { stylists } from '../../data';
 const StylistsPage: FC = () => {
     return (
         <Container fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="stylistsPage_mainImage" src={heroImage} effect="blur" />
+            <LazyLoadImage id="stylistsPage_mainImage" src={heroImage} alt="The Raquel & Company stylist team" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
-                <div id="stylistsPage_meetOurTeam">Meet our Team</div>
+                <h1 id="stylistsPage_meetOurTeam" className="page-heading">Meet our Team</h1>
             </Row>
             <Row>
                 <Col>
