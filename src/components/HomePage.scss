@@ -13,6 +13,24 @@
     }
 }
 
+// mobile only: a wide image shown whole, centered in a frame the same height as the other carousel images
+.carousel-image-backdrop {
+    display: flex;
+    align-items: center;
+    height: calc(100vh - 91px);
+    width: 100%;
+}
+
+.carousel-image-whole {
+    width: 100%;
+    height: auto;
+    // fade the photo's edges into the backdrop color
+    mask-image:
+        linear-gradient(transparent, #000 15%, #000 88%, transparent),
+        linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+    mask-composite: intersect;
+}
+
 .white-text-black-border {
     @extend .raleway-font;
     color: $color4;

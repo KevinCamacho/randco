@@ -41,9 +41,15 @@ const HomePage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
                         {carouselData.map((carouselItem) => {
                             const imageName = isMobile ? carouselItem.mobileImage : carouselItem.desktopImage;
                             const carouselImage = getImage('carousel', imageName);
+                            const showWholeImage = isMobile && carouselItem.mobileBackdropColor;
                             return (
                                 <Carousel.Item className="cursor-pointer" onClick={() => handleCarouselImageClick(carouselItem)}>
-                                    <LazyLoadImage className="carousel-image" src={carouselImage} alt={carouselItem.altText} effect="blur" />
+                                    {showWholeImage ?
+                                        <div className="carousel-image-backdrop" style={{ backgroundColor: carouselItem.mobileBackdropColor }}>
+                                            <LazyLoadImage className="carousel-image-whole" src={carouselImage} alt={carouselItem.altText} effect="blur" />
+                                        </div> :
+                                        <LazyLoadImage className="carousel-image" src={carouselImage} alt={carouselItem.altText} effect="blur" />
+                                    }
                                     <Carousel.Caption>
                                         <h3 className="white-text-black-border">{carouselItem.text}</h3>
                                     </Carousel.Caption>

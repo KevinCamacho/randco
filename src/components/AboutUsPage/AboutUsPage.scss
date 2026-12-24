@@ -14,15 +14,19 @@
 }
 
 #aboutUsPage_mainImage {
-    height: 250px;
+    height: 320px;
     width: 70%;
     object-fit: cover;
+    object-position: 50% 17%;
 }
 
+// mobile uses a portrait photo (see AboutUsPage.tsx), shown in a 4:5 frame
 @media screen and (max-width: 767px) {
     #aboutUsPage_mainImage {
-        height: 200px;
+        height: auto;
         width: 100%;
+        aspect-ratio: 4 / 5;
+        object-position: 50% 30%;
     }
 }
 
