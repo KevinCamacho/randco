@@ -5,7 +5,7 @@ import { StaticRouter } from 'react-router-dom';
 import App from './App';
 
 // used only at build time by scripts/prerender.js to turn each route into static HTML
-export { seoPages, SITE_URL } from './data';
+export { seoPages, notFoundPage, SITE_URL } from './data';
 
 export const render = (url: string): string => renderToString(
     <React.StrictMode>

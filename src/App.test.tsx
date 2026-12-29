@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import App from './App';
+import { getSeoPage, notFoundPage, seoPages } from './data';
 
 const routes = [
     '/',
@@ -24,5 +25,25 @@ describe('App', () => {
         );
         expect(screen.getAllByText('Contact Us').length).toBeGreaterThan(0);
         expect(document.querySelector('.route-root')).toBeInTheDocument();
+        expect(document.querySelectorAll('h1')).toHaveLength(1);
+        expect(document.title).toBe(getSeoPage(route)?.title);
+    });
+
+    it('has SEO data for exactly the routes above', () => {
+        expect(seoPages.map(page => page.path).sort()).toEqual([...routes].sort());
+    });
+
+    it('uses the same SEO data with a trailing slash', () => {
+        expect(getSeoPage('/services/')).toBe(getSeoPage('/services'));
+    });
+
+    it('shows the not found page for unknown URLs', () => {
+        render(
+            <MemoryRouter initialEntries={['/does-not-exist']}>
+                <App />
+            </MemoryRouter>,
+        );
+        expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(notFoundPage.heading);
+        expect(document.title).toBe(notFoundPage.title);
     });
 });

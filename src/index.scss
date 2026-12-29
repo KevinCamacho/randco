@@ -35,7 +35,10 @@ body {
 }
 
 // page titles are real headings for search engines, but keep the look of the text they replaced
-.page-heading {
+// (:where keeps this as weak as a plain h1/h2 rule: every page's scss re-imports this file, so a
+// class selector here would override sizes like .headline that were set by an earlier page)
+h1:where(.page-heading),
+h2:where(.page-heading) {
   font-size: inherit;
   font-weight: inherit;
   line-height: inherit;

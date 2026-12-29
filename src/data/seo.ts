@@ -25,7 +25,7 @@ export const seoPages: ISeoPage[] = [
     {
         path: '/services',
         title: 'Services & Prices | Raquel & Company Hair Salon, Montgomery NY',
-        description: 'Haircut, color, highlight, balayage and styling prices at Raquel & Company in Montgomery, NY. Every service is customized for each guest.',
+        description: 'Prices for women\'s and men\'s haircuts, color, gloss, gray blending and styling at Raquel & Company in Montgomery, NY.',
         heading: 'Hair Salon Services and Prices',
     },
     {
@@ -43,13 +43,13 @@ export const seoPages: ISeoPage[] = [
     {
         path: '/things-to-do',
         title: 'Things to Do in Montgomery, NY | Raquel & Company',
-        description: 'Places to eat, shop and explore near Raquel & Company in the village of Montgomery, NY, picked by our team.',
+        description: 'Places to eat, shop and explore near Raquel & Company hair salon in Montgomery, NY.',
         heading: 'Things to Do, See and Eat in Montgomery, NY',
     },
     {
         path: '/products',
         title: 'Hair Products | Raquel & Company, Montgomery NY',
-        description: 'Professional hair care products we use and sell at Raquel & Company hair salon in Montgomery, NY.',
+        description: 'R+Co hair care products, used and offered at Raquel & Company hair salon in Montgomery, NY.',
         heading: 'Hair Products',
     },
     {
@@ -72,4 +72,13 @@ export const seoPages: ISeoPage[] = [
     },
 ];
 
-export const getSeoPage = (path: string): ISeoPage | undefined => seoPages.find(page => page.path === path);
+// Shown for any URL that isn't in the list above. Not part of the sitemap.
+export const notFoundPage: ISeoPage = {
+    path: '/404',
+    title: 'Page Not Found | Raquel & Company',
+    description: 'This page could not be found.',
+    heading: 'Page Not Found',
+};
+
+// "/services/" and "/services" are the same page
+export const getSeoPage = (path: string): ISeoPage | undefined => seoPages.find(page => page.path === (path.replace(/\/+$/, '') || '/'));

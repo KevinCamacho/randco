@@ -11,9 +11,10 @@ const AboutUsPage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
     const raquelImage = getImage('AboutUsPage', raquelImageName);
     const heroImageName = isMobile ? 'hero.jpg' : 'hero-desktop.jpg';
     const heroImage = getImage('AboutUsPage', heroImageName);
+    const heroAltText = isMobile ? 'Raquel & Company stylists doing each other\'s hair' : 'The Raquel & Company team holding salon gift bags';
     return (
         <Container id="aboutUsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="aboutUsPage_mainImage" src={heroImage} alt="Inside Raquel & Company hair salon in Montgomery, NY" effect="blur" />
+            <LazyLoadImage id="aboutUsPage_mainImage" src={heroImage} alt={heroAltText} effect="blur" />
             <Row style={{ marginTop: '17px' }}>
                 <h1 id="aboutUsPage-AboutUsText" className="page-heading">About Us</h1>
             </Row>

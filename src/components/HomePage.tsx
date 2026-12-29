@@ -52,7 +52,7 @@ const HomePage: FC<{ isMobile: boolean }> = ({ isMobile }) => {
                                         <LazyLoadImage className="carousel-image" src={carouselImage} alt={carouselItem.altText} effect="blur" />
                                     }
                                     <Carousel.Caption>
-                                        <h2 className="h3 white-text-black-border">{carouselItem.text}</h2>
+                                        <h2 className="white-text-black-border">{carouselItem.text}</h2>
                                     </Carousel.Caption>
                                 </Carousel.Item>)
                         })}

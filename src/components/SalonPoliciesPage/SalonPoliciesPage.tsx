@@ -9,7 +9,7 @@ import { salonPolicies } from '../../data';
 const SalonPoliciesPage: FC = () => {
     return (
         <Container id="salonPoliciesPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="salonPoliciesPage_mainImage" src={hero} alt="Inside Raquel & Company hair salon" effect="blur" />
+            <LazyLoadImage id="salonPoliciesPage_mainImage" src={hero} alt="Raquel & Company stylists doing each other's hair" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
                 <h1 id="salonPoliciesPage-title" className="page-heading">{salonPolicies.title}</h1>
             </Row>

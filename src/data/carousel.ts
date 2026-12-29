@@ -13,7 +13,7 @@ export const carouselData: ICarousel[] = [
         "desktopImage": "GAB_7959.jpg",
         "mobileImage": "GAB_7959.jpg",
         "text": "Meet the team behind it all",
-        "altText": "Meet the team",
+        "altText": "The Raquel & Company stylist team",
         "navigate": "/meet-the-stylists",
         "mobileBackdropColor": "#d0d6cb"
     },
@@ -21,7 +21,7 @@ export const carouselData: ICarousel[] = [
         "desktopImage": "RCO-101.jpg",
         "mobileImage": "RCO-101.jpg",
         "text": "Check out our products",
-        "altText": "Products",
+        "altText": "R+Co hair products",
         "navigate": "/products"
     }
 ];

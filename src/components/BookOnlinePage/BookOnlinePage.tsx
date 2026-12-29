@@ -8,7 +8,7 @@ import bookingHero from '../../images/BookOnlinePage/hero.jpg';
 const BookOnlinePage: FC = () => {
     return (
         <Container id="bookOnlinePage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="bookOnlinePage_mainImage" src={bookingHero} alt="Hair styling at Raquel & Company" effect="blur" />
+            <LazyLoadImage id="bookOnlinePage_mainImage" src={bookingHero} alt="Raquel & Company gift bags balanced on a pair of high heels" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
                 <h1 id="bookOnlinePage-title" className="page-heading">Book Online</h1>
             </Row>

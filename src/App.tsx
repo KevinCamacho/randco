@@ -18,7 +18,8 @@ import { LazyLoadImage } from 'react-lazy-load-image-component';
 import TestimonialsPage from './components/TestimonialsPage/TestimonialsPage';
 import BookOnlinePage from './components/BookOnlinePage/BookOnlinePage';
 import SalonPoliciesPage from './components/SalonPoliciesPage/SalonPoliciesPage';
-import { SITE_URL, getSeoPage } from './data';
+import NotFoundPage from './components/NotFoundPage/NotFoundPage';
+import { SITE_URL, getSeoPage, notFoundPage } from './data';
 
 
 const App = () => {
@@ -29,6 +30,7 @@ const App = () => {
     useEffect(() => {
         const seoPage = getSeoPage(location.pathname);
         if (!seoPage) {
+            document.title = notFoundPage.title;
             return;
         }
         document.title = seoPage.title;
@@ -71,6 +73,7 @@ const App = () => {
                 <Route path='/book-online' element={<BookOnlinePage />} />
                 <Route path='/salon-policies' element={<SalonPoliciesPage />} />
                 <Route path='/contact-us' element={<ContactUsPage />} />
+                <Route path='*' element={<NotFoundPage />} />
             </Routes>
         </div>
     )

@@ -12,7 +12,7 @@ import { LazyLoadImage } from 'react-lazy-load-image-component';
 const ContactUsPage: FC = () => {
     return (
         <Container id="contactUsPage-container" fluid="md" className="route-root" style={{ textAlign: 'center' }}>
-            <LazyLoadImage id="contactUsPage_mainImage" src={heroImage} alt="Raquel & Company hair salon at 9 Bridge St, Montgomery, NY" effect="blur" />
+            <LazyLoadImage id="contactUsPage_mainImage" src={heroImage} alt="Phone showing a call from R + Co Salon, held up by the Raquel & Company team" effect="blur" />
             <Row style={{ marginTop: '17px' }}>
                 <h1 className="page-heading" style={{ fontSize: '150%' }}>Get in touch with Raquel & Company</h1>
                 <Col>
